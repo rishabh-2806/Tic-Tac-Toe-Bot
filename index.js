@@ -1,5 +1,5 @@
-var userChoice;
-var computerChoice;
+var userChoice = "X";
+var computerChoice = "O";
 
 document.getElementById("toggle").addEventListener("change", function () {
     userChoice = document.getElementById("toggle").checked ? "O" : "X";
@@ -8,13 +8,13 @@ document.getElementById("toggle").addEventListener("change", function () {
     }else{
         computerChoice = "O";    
     }
-})
+});
 
 let user = new Image();
-user.src ="images/${userChoice}.png";
+user.src = `images/${userChoice}.png`;
 
 let computer = new Image();
-computer.src ="images/${computerChoice}.png";
+computer.src = `images/${computerChoice}.png`;
 
 let board = [
     ['', '', ''],
